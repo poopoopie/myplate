@@ -50,7 +50,7 @@
 
 - EVOO。
 - Kefir、乾酪、可可。
-- 薑黃、黑胡椒、迷迭香、黑種草籽（Nigella sativa; Thymoquinone）、余甘子（Amla; 降 LDL & PCSK9）。
+- 薑黃、黑胡椒、黑種草籽（Nigella sativa; Thymoquinone）、余甘子（Amla; 降 LDL & PCSK9）。
 - 洋甘菊：Apigenin
 - 乾橙皮（Orange peel）
 
@@ -99,6 +99,7 @@
 - 綠國寶茶（Green Rooibos）：PA 風險、Aspalathin 表現不強
 - 黑蒜：沒有機、和生大蒜成只差成分比例不同(果糖更高)。
 - 椰子麵粉：大部分非水溶性纖維、容易孳生沙門氏菌
+- 迷迭香：Pb、Cd 濃度高。
 
 ## 5. 已研究但尚未找到合適商品
 
