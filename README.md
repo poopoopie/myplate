@@ -57,6 +57,7 @@
 - Kefir、乾酪、可可。
 - 薑黃、黑胡椒、黑種草籽（Nigella sativa; Thymoquinone）、余甘子（Amla; 降 LDL & PCSK9）。
 - 乾橙皮（Orange peel）
+- 枸杞 (; Zeaxanthin, AA-2βG)
 
 ## 4. 已評估，不再主動推薦
 
