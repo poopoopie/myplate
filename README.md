@@ -53,19 +53,25 @@
 - 三色藜麥、大麥(含完整麩皮)、燕麥(去殼)。
 - 蓮藕 (去皮、去節; Gallocatechin)
 
-### 堅果、種子、藻類
+### 脂肪類
 
-- 核桃、夏威夷果、胡桃、開心果、南瓜子、巴西堅果。
-- 野生愛玉籽（連殼）。
-- Spirulina、Chlorella。
+- 堅果、種子
+  - 核桃
+  - 夏威夷果
+  - 南瓜子
+  - 巴西堅果
+  - 胡桃 (; Proanthocyanidins; Pb)
+  - 開心果
+- EVOO
 
 ### 其他
 
-- EVOO。
 - Kefir、乾酪、可可。
 - 薑黃、黑胡椒、黑種草籽（Nigella sativa; Thymoquinone）、余甘子（Amla; 降 LDL & PCSK9）。
 - 乾橙皮（Orange peel）
 - 枸杞 (; Zeaxanthin, AA-2βG)
+- Spirulina、Chlorella。
+- 野生愛玉籽（連殼）。
 
 ## 4. 已評估，不再主動推薦
 
