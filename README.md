@@ -20,6 +20,7 @@
 ### 蔬菜 (全有機)
 
 - 全聯常見有機蔬菜
+  - 地瓜葉(Caffeoylquinic acids,Lutein)
   - 十字花科
     - 小松菜
     - 羽衣甘藍
