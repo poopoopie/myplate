@@ -131,6 +131,8 @@
 - 歐洲野生越橘乾（Bilberry）：糖分高、貴、表現輸藍莓。
 - 黑醋栗乾（Blackcurrant）：糖分高、貴、表現輸藍莓。
 - 黑樹莓乾（Black raspberry）：糖分高、貴、表現輸藍莓。
+- 紅(黑)棗
+- 椰棗：Allomelanin; 糖, HMF
 - 綠國寶茶（Green Rooibos）：PA 風險、Aspalathin 表現不強
 - 黑蒜：沒有機、和生大蒜成只差成分比例不同(果糖更高)。
 - 椰子麵粉：大部分非水溶性纖維、容易孳生沙門氏菌
