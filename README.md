@@ -90,6 +90,11 @@
 - (紅)薏仁：真菌毒素高。
 - 小麥：輸大麥。
 
+- 花生：Aflatoxins、PNA、Pb & Cd 高
+- 杏仁果：Isorhamnetin、草酸
+- 腰果：普通、Ni、草酸
+- 松子：Pinolenic acid; Cd、Pine nut syndrome
+
 - 碗豆嬰：草酸、Perchlorate。
 - 西洋菜：重金屬、寄生蟲。
 - 油菜：輸其它常見十字花科。
