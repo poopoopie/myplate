@@ -94,6 +94,7 @@
 - 杏仁果：Isorhamnetin、草酸
 - 腰果：普通、Ni、草酸
 - 松子：Pinolenic acid; Cd、Pine nut syndrome
+- (黑)芝麻：游離草酸高
 
 - 碗豆嬰：草酸、Perchlorate。
 - 西洋菜：重金屬、寄生蟲。
